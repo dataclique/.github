@@ -22,6 +22,11 @@ about: Define one outcome, its interface, and observable acceptance criteria.
        can be inline; use a block for multi-line or related signatures.
      - CLI, event or wire API: show command usage, a payload, or a schema;
        specify outputs and failure behavior.
+     Cover each key integration boundary the issue touches, not just the new
+     surface. Identify its caller and owner, then show their shared contract:
+     the actual command, typed signature, config, event, or payload, with
+     relevant errors. For an unchanged dependency, link its declaration and
+     show the exact operation, fields or subset this issue uses.
      Link the declaration for an existing interface. Specify relevant side
      effects, identity, and retry behavior. Label unresolved details rather
      than inventing a contract. Describe what callers can rely on, not how
