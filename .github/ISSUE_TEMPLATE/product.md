@@ -11,15 +11,21 @@ about: Define one outcome, its interface, and observable acceptance criteria.
 
 ## Interface
 
-<!-- Name the caller or consumer and the component that owns the contract.
-     Show the exact interfaces to add, change, or integrate with. Give named
-     function signatures with parameter, return, and error types; for other
-     surfaces, give command syntax, event payloads, or schema fields. Label
-     each interface as proposed, changed, or unchanged. For existing surfaces,
-     link the owning declaration and name the caller or integration point.
-     Specify relevant side effects, identity, and retry/recovery behavior.
-     Describe the contract, not the implementation steps. If a signature or
-     schema is undecided, state the open decision and mark any sketch as proposed. -->
+<!-- Name the caller and the component that owns the contract. Show the interface
+     itself, not a prose inventory of its parts. Label it existing, changed,
+     or proposed. Use the interface's native syntax in a fenced code block:
+     - Config or schema: a valid, representative document (TOML, YAML, JSON,
+       etc.) with actual keys and sample values. State required fields,
+       types, allowed values, defaults, and invalid-input behavior.
+     - Function or tool: a typed signature or typed sketch, including
+       parameter, return, and error types. A single short typed signature
+       can be inline; use a block for multi-line or related signatures.
+     - CLI, event or wire API: show command usage, a payload, or a schema;
+       specify outputs and failure behavior.
+     Link the declaration for an existing interface. Specify relevant side
+     effects, identity, and retry behavior. Label unresolved details rather
+     than inventing a contract. Describe what callers can rely on, not how
+     to implement it. -->
 
 ## Acceptance criteria
 
