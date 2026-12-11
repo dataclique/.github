@@ -12,12 +12,14 @@ about: Define one outcome, its interface, and observable acceptance criteria.
 ## Interface
 
 <!-- Name the caller or consumer and the component that owns the contract.
-     Show the smallest useful interface: types/signatures, commands, a wire/data
-     schema, or a link to an existing contract. Include relevant outputs,
-     failures, side effects, identity and retry/recovery semantics.
-     Describe the contract, not an internal algorithm or implementation plan.
-     If unchanged, link the existing interface and identify the behavior being
-     corrected. Call out unresolved decisions instead of inventing an API. -->
+     Show the exact interfaces to add, change, or integrate with. Give named
+     function signatures with parameter, return, and error types; for other
+     surfaces, give command syntax, event payloads, or schema fields. Label
+     each interface as proposed, changed, or unchanged. For existing surfaces,
+     link the owning declaration and name the caller or integration point.
+     Specify relevant side effects, identity, and retry/recovery behavior.
+     Describe the contract, not the implementation steps. If a signature or
+     schema is undecided, state the open decision and mark any sketch as proposed. -->
 
 ## Acceptance criteria
 
