@@ -13,7 +13,7 @@ about: Define one outcome, its interface, and observable acceptance criteria.
 
 <!-- Name the caller and the component that owns the contract. Show the interface
      itself, not a prose inventory of its parts. Label it existing, changed,
-     or proposed. Use the interface's native syntax in a fenced code block:
+     or new. Use the interface's native syntax in a fenced code block:
      - Config or schema: a valid, representative document (TOML, YAML, JSON,
        etc.) with actual keys and sample values. State required fields,
        types, allowed values, defaults, and invalid-input behavior.
